@@ -13,7 +13,7 @@ import pathlib
 from pathlib import Path
 from argparse import ArgumentParser
 
-sys.path.insert(1, '../hal/')
+sys.path.insert(1, '../hal_py/')
 import person
 from person import Person
 
